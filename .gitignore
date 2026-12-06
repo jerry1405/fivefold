@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+package-lock.json
+
+# Build output
+build/
+dist/
+out/
+*.whl
+
+# Local saves and scratch
+*.save.json
+savegame*.json
+scratch/
+tmp/
+.tmp/
+
+# Secrets — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.*
+
+# OS
+.DS_Store
+.AppleDouble
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
