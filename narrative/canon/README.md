@@ -2,6 +2,20 @@
 
 How fixed world history, the player's starting life, and the state a continent is in all fit together.
 
+## Who the player can be
+
+**[CANON]** Anyone. The cast is authored in three tiers:
+
+- **Pillars** — a handful of characters with strong influence, who carry the main plot forward.
+- **Named supporting cast** — roughly ten to fifteen, very important without headlining.
+- **Everyone else** alive in the world.
+
+The player may inhabit any tier, or invent someone the world has never heard of.
+
+**Main character, side character and mob are labels for the writers, not rules in the world.** They exist so the team can track who is who. Plot participation is *not* gated by them: a mob and a main character can act in the same event, in the same storyline. In the prequel's world only a main character could touch the main plot; here anyone can, and that is the change the whole setting is built on.
+
+Calling a fisherman's son a mob means one thing only: **the world carries on regardless of what he does.** It describes the world's indifference, not his ceiling — and the prince beside him is in exactly the same position.
+
 ## Canon events
 
 **[CANON]** The world follows a calendar and contains events that occur **whether or not the player is present**. The player's route changes their proximity to those events — what they know, who they meet, and whether they take part. It does not change whether the events happen.

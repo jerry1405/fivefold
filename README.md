@@ -1,6 +1,6 @@
 # Fivefold
 
-**A living fantasy world that keeps running when you look away — and a research programme into how contribution is measured, hidden inside it.**
+**An isekai game.** You are dropped into another world — one that was already running, and that will carry on running whether or not you do anything about it.
 
 > *Here's a world. Here's a life. What are you going to do with it?*
 
@@ -8,13 +8,21 @@
 
 ## What this is
 
-Most RPGs hand you a world that waits for you. This one doesn't.
+The question the whole project exists to answer is a simple one, and most isekai stories skip it by making you the chosen one:
 
-People here know only what they could plausibly know. Markets respond to scarcity. Political authority genuinely constrains what a given person can do. Events happen on a calendar whether or not you are standing there. Infrastructure built in one run changes what is possible in the next. You are not born the chosen one — you are handed a particular life, a position, and a set of constraints, and the game is what you decide to do with them.
+> **If you were dropped into another world tomorrow, what would your life actually look like?**
 
-Underneath the fiction sits the actual research question: **what is a contribution actually worth?** Two people cut the same quantity of wood. A conventional game pays them the same. This one asks what that wood is worth given the state of the world right now — whether it relieved a shortage, whether it would have happened anyway, and whether anyone noticed. An **AI Accountant** watches the whole economy and rewards realised effect rather than activity.
+Not what would the prophecy say about you. What would you *do* — with the family you happened to be born into, the skills you happened to have, the money you didn't have, and a world that has its own problems and no particular interest in yours.
 
-The game is the instrument. The world is the laboratory. Both are real deliverables.
+So you describe who you want to be, in your own words — *the son of a fisherman in a country whose economy is failing* — and the world puts you there. From that point nothing is prescribed. Become a merchant. Become a cook. Pick up a sword, or cast, or carry both. There are no classes to be locked into; "class" here is just a word people use about themselves.
+
+Most RPGs hand you a world that waits for you. This one doesn't. People know only what they could plausibly know. Markets respond to scarcity. Political authority genuinely constrains what a given person can do. Canon events arrive on a calendar whether or not you are standing there. Infrastructure built in one run changes what is possible in the next.
+
+And because it is a real simulation rather than a story engine, it can answer the question for more than one person. **What would *you* do, dropped into this world? What would someone else do?** Different people, same world, measurably different lives. That is the experiment.
+
+Underneath the fiction sits the mechanism that makes it measurable: **what is a contribution actually worth?** Two people cut the same quantity of wood. A conventional game pays them the same. This one asks what that wood is worth given the state of the world right now — whether it relieved a shortage, whether it would have happened anyway, and whether anyone noticed. An **AI Accountant** watches the whole economy and rewards realised effect rather than activity.
+
+One honest constraint, stated up front: a game cannot generate story on demand, and this one does not pretend to. The world is authored, deeply and deliberately, and your freedom is freedom of action inside it rather than freedom to invent it. That limit is the price of the world being coherent enough to answer the question at all.
 
 ---
 
@@ -43,6 +51,16 @@ The seal breaks because the chimera outgrew the rules that contained it.
 Play again as someone else and you arrive knowing things your new character has no business knowing. That gap is not a bug to be patched. It is the point.
 
 ---
+
+## Who you play
+
+Anyone.
+
+The cast is authored in three tiers. A handful of **pillars** carry the main plot — the characters whose decisions move world history. Behind them sit **ten to fifteen further characters** who matter a great deal without headlining. And beyond those is everyone else alive in the world.
+
+**The player may be any of them, or none of them.** Take a pillar and live the arc that was written for them. Take one of the fifteen. Or describe someone the world has never heard of and be them instead.
+
+Main character, side character, mob — those are labels the writers use to keep track of who is who. They are not rules. A fisherman's son and a crown prince can walk into the same event, and the world will not stop the fisherman's son from mattering. The difference is only that the world carries on without him if he does nothing, and it would have carried on without the prince too.
 
 ## How we're building it
 

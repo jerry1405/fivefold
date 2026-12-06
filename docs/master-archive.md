@@ -1,6 +1,6 @@
 # The World, the Game, and the Accountant
 
-**Master Archive — Version 1.1**
+**Master Archive — Version 1.2**
 
 *A consolidated record of the world, its cosmology, its five continents and their stories, the Contribution Index, the AI Accountant, and the Olam framework.*
 
@@ -83,7 +83,15 @@ Passages marked **Editorial note** are analysis and observation, not canon. They
 
 ## 1. The central thesis
 
-**[CANON]** The ambition is not a fantasy RPG with AI-generated dialogue. It is a world whose systems continue to operate coherently beyond the player's attention. People have limited knowledge. Economies respond to supply, demand and scarcity. Political authority constrains what different characters can do. Events unfold on a calendar. Infrastructure changes what is possible for later generations. The player enters an already-functioning world rather than a blank stage waiting for them.
+**[CANON]** **This is an isekai game**, and that is the project's essence rather than its genre label. The question it exists to answer is the one most isekai stories avoid by making the arrival a chosen one:
+
+> **If you were dropped into another world tomorrow, what would your life actually look like?**
+
+Not what the prophecy says about you — what you would *do*, with the family you happened to be born into, the skills you happened to have, the money you didn't have, and a world that has its own problems and no particular interest in yours.
+
+And because the world is a real simulation rather than a story engine, the question can be asked of more than one person. Different people, dropped into the same world, living measurably different lives: **that comparison is the experiment.** It is also the point at which the game purpose and the research purpose below stop being two things.
+
+**[CANON]** The ambition is therefore not a fantasy RPG with AI-generated dialogue. It is a world whose systems continue to operate coherently beyond the player's attention. People have limited knowledge. Economies respond to supply, demand and scarcity. Political authority constrains what different characters can do. Events unfold on a calendar. Infrastructure changes what is possible for later generations. The player enters an already-functioning world rather than a blank stage waiting for them.
 
 The player-facing question is **"Who do you want to be?"** The fantasy on offer is not that the player is automatically the chosen one. It is that the player receives a particular life, position and set of constraints, and then decides what to do with them.
 
@@ -871,22 +879,39 @@ This is the design's cleanest alignment between fiction and mechanic. The projec
 >
 > The economic layer already rewards precisely that shape: **forecasting contribution** credits correctly anticipating a shortage before it becomes critical. Second-playthrough foreknowledge should route into the Contribution Index, not around the content. Knowing where the mill should go is worth something; skipping the act in which the village needed one is worth nothing.
 
-## 24. The player among five protagonists
+## 24. Who the player is
 
-**[OPEN] — and the most load-bearing open question in the narrative design.**
+**[CANON] — settled.** The player can be anyone. The answer is not one of the two obvious options; it is all of them.
 
-Each continent has its own protagonist with a complete arc: the boy who refused to close his eyes, Albert and Arthur, the transferred prince, Jay, the third prince and the Marquis's son. The player, meanwhile, builds a character from a starting life.
+### 24.1 The cast, in three tiers
 
-Two possibilities:
+| Tier | Count | Role |
+|---|---|---|
+| **Pillars** | a handful | Characters with strong influence over the storyline, who carry the main plot forward. |
+| **Named supporting cast** | roughly 10–15 | Very important characters who are not the headliners. |
+| **Everyone else** | the world | Anyone else alive in the era. |
 
-1. **The player is one of the five.** The five storylines become five playable routes, and the 15–30 starting lives collapse into five identities.
-2. **The player shares the world with them.** The five are their continent's heroes with their own canon arcs; the player is someone else alive in the same era, whose route determines how close they get.
+**The player may inhabit any tier, or none of it.** They may take a pillar and live the arc written for them. They may take one of the ten to fifteen. Or they may describe, in their own words, somebody the world has never heard of, and be that person instead — which is what the freeform entry in §18 is for.
 
-The author's framing — *interact with different characters from different storylines* — indicates the second.
+### 24.2 Main character, side character, mob
 
-> **Editorial note.** The second reading is also the stronger one, for three reasons. It preserves the 15–30 starting lives and the freeform entry, which are among the design's most distinctive features. It lets each continent's canon run to its conclusion with or without the player, which is what the design already demands of canon events. And it makes the player's role the thesis of the entire project: Alan gets the songs; the player gets to be whoever actually moved the outcome. The House Blue theme — that visible heroism and invisible structural contribution both change history — stops being a theme and becomes the player's job description.
->
-> It also resolves what the twelve-hour opening is. It is not the hero's arc replayed. It is your life, running alongside the hero's arc, on a continent that does not know there is anywhere else.
+These are **labels for the writers, not rules in the world.** They exist so the team can keep track of who is who. They confer nothing and restrict nothing.
+
+Specifically: **plot participation is not gated by label.** A main character and a mob can take part in the same event and the same storyline. In the prequel's world only a main character could touch the main plot points; here a mob can too, and that change is the whole point.
+
+A fisherman's son is a mob. That means only this: **the world will carry on regardless of what he does.** It is a statement about the world's indifference, not about his ceiling — and the same is true of the prince standing next to him.
+
+> **Editorial note — a correction.** An earlier reading of this archive proposed that the player is an *anomaly* in the prequel's sense. That is wrong, and the author has said so directly. See §24.3.
+
+### 24.3 What an anomaly actually was, and why the player is not one
+
+**[CANON]** In the Class Era, taking a class sealed half your destiny, and every subsequent in-class action sealed it further. An **anomaly** was a person who went beyond what their destiny required of them — past the class limit, past the gradient, past the life the system had priced for them. That is why anomalies either changed the world or vanished without trace: there was no middle outcome for someone acting outside the curve.
+
+**[CANON]** After the reform, effectively everyone became an anomaly. A term that applies to all people distinguishes none of them, so it no longer describes anybody in particular — it survives, like "class", as vocabulary rather than mechanism.
+
+So the player is not an anomaly in the prequel's sense. The player is simply free, along with everyone else in the world. That freedom is the reform's result, and it is the reason the three labels can be bookkeeping rather than law.
+
+> **Editorial note.** This is a better answer than either option originally posed, because it keeps what each was reaching for. Canon events still run with or without the player, so the world retains its indifference. The freeform entry and the authored starting lives both survive, because the authored cast and the invented stranger are two doors into the same world. And the thesis is intact: if a mob can stand in a main character's event and change its outcome, then the question of who actually mattered is answered by what they did, which is precisely what the Contribution Index exists to measure.
 
 ---
 
@@ -1261,7 +1286,7 @@ Consolidated. Resolved items from v0.1 are marked.
 
 ### The player
 
-9. **The player's relationship to the five protagonists.** (§24) — highest priority. The prequel supplies a strong candidate answer: its role system (main character / side character / mob) and its **anomaly** — one who occupies none of the three, and who either changes the world or vanishes trying. See [`../narrative/prequel/`](../narrative/prequel/).
+9. ~~**The player's relationship to the five protagonists.**~~ **Resolved** — §24. The player may be a pillar, one of the ten to fifteen named supporting cast, or someone entirely invented. Main character, side character and mob are writers' labels, not rules, and plot participation is not gated by them.
 10. The complete list of starting identities and what changes mechanically between them. (§19)
 11. ~~Whether a starting life is social position or a residue of the class system.~~ **Resolved** — §19.1. It is social position; there is no class system, only a word players apply to themselves.
 12. The full list of opening sequences and route-specific storylines.
@@ -1330,6 +1355,8 @@ Where v0.1 was conservative because its sources were fragmentary, this version i
 ---
 
 # Appendix C — Changelog
+
+**v1.2** — Stated the isekai premise as the project's essence in §1, with the comparison between different people in the same world named as the experiment. Rewrote §24 to settle who the player is: any tier of the authored cast, or someone invented. Established the three-tier cast, and that main character / side character / mob are writers' labels that gate nothing. Corrected the earlier claim that the player is an *anomaly*, and recorded what an anomaly actually was and why the term no longer distinguishes anyone. Closed the last of the player-facing open questions.
 
 **v1.1** — Incorporated the prequel source material. Rewrote §4 (the Class Era) with the actual class mechanics: the selection ceremony at ten, tiered options, the per-class experience gradient, class influence over personality and physique, and the god-forsaken class. Added §19.1 establishing that the present day has no class system — only a player-applied word — which settles the open question about whether a starting life is a class. Clarified what distinguishes Continent Five now that no continent has classes. Added the prequel page under `narrative/prequel/` and the no-identity-modifier constraint to the economic layer.
 

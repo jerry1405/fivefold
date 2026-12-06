@@ -76,7 +76,19 @@ Ray's own position is that *everyone* is an anomaly until they choose a role. So
 
 > **Once you accept a role, your destiny becomes half sealed in stone — and your actions become predictable to the beings that matter.**
 
-**[OPEN] — but strongly indicated.** Fivefold has five continents, each with its own main character, and a player who arrives as somebody else entirely. The prequel supplies the vocabulary: **the player is an anomaly.** It also reframes the game's opening question. *Who do you want to be?* stops being a character-creation prompt and becomes the world's actual mechanic — choosing a role is choosing how much of your destiny to seal, and declining to choose is the thing anomalies do.
+### What an anomaly was
+
+**[CANON]** Taking a class sealed half a person's destiny, and every in-class action after it sealed more. An **anomaly** was someone who went beyond what their destiny required of them — past the class limit, past the gradient, past the life the system had already priced for them.
+
+That is why the outcomes were binary. Acting outside the curve meant either changing the world or vanishing without having changed anything; the system offered no ordinary result for it.
+
+### Why the player is *not* one
+
+**[CANON]** After the reform, effectively **everyone became an anomaly**. A word that describes all people distinguishes none of them, so it stopped picking anyone out. Like "class", it survives as vocabulary rather than mechanism.
+
+The three roles survive the same way, and only as far as this project's own bookkeeping: main character, side character and mob are **labels the writers use to track who is who**, borrowed because they are the aptest words available. They are not inherited rules, and they gate nothing. In Fivefold a mob and a main character can take part in the same event — which is the precise thing that was impossible in the prequel's world, and the clearest single measure of what the reform changed.
+
+So the player is not an anomaly. The player is free, along with everybody else. See the archive §24.
 
 ---
 

@@ -26,7 +26,7 @@ The seal fails because the chimera governing Continent Four's evolution outgrew 
 
 **Open, and listed in priority order:**
 
-1. **The player's relationship to the five protagonists.** Each continent has its own hero with a complete arc, while the player builds a character from a starting life. Are they one of the five, or someone else alive in the same era? Everything downstream depends on this.
+1. ~~**The player's relationship to the five protagonists.**~~ **Resolved.** The player can be anyone: a pillar, one of the ten to fifteen named supporting cast, or someone invented from scratch. Main character, side character and mob are writers' labels for tracking the cast — they gate nothing, and a mob can act in a main character's event. See the archive §24.
 2. **Whether the rewrite is unwinding.** The partition *was* the wish. If the partition is broken, does the rest of the exchange still hold — or is the class system returning?
 3. **What determined which class options a person was offered**, and whether that mechanism still exists. What a class *was* is now settled — see [`prequel/`](prequel/).
 4. **The canon calendar** — per continent, and whether the five share a timeline before the break.
