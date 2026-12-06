@@ -34,7 +34,11 @@ the Line fails — all five continents open
 
 **[OPEN]** Whether the opening arc *is* the continent's canon storyline seen from the player's vantage, or a parallel arc of the player's own that intersects it.
 
-**[OPEN] — a tension to resolve deliberately.** A starting life is, mechanically, a class: a world-assigned position setting an early ceiling. The cosmology holds that classes were abolished ten thousand years ago. Either a starting life is explicitly *social position* rather than assigned capability — a real and defensible distinction worth stating in the fiction — or the residue of the class system is the character-creation screen, which makes it a plot point rather than a menu. The second is more interesting and considerably riskier, and it interacts with the open question of whether the rewrite is unwinding.
+**[CANON] — settled.** A starting life is **social position**, not a class. There is no class selection step anywhere in character creation, because there is no class system to select from.
+
+"Class" survives only as a word players use about themselves. Saying *I'm a mage* means precisely and only *I do magic*. It confers nothing and forbids nothing. A player may carry a sword, a staff and a shield at once, open with the blade, finish with a spell, and call themselves whatever they like — switching costs nothing and loses nothing, because there is no progression attached to the label.
+
+A starting life therefore gives you a family, a place, a set of circumstances and a set of people who already have opinions about you. It never gives you a ceiling. See the archive, §19.1, and [`../prequel/`](../prequel/) for the system this replaced.
 
 ## Determination states: what a continent *is* when you arrive
 

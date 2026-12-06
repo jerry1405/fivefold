@@ -6,6 +6,7 @@ The world, its history, its five continents and their stories.
 
 - [`canon/`](canon/) — canon events, the calendar, and determination states
 - [`continents/`](continents/) — one folder per continent: its system, its storyline, its cast
+- [`prequel/`](prequel/) — source material for the Class Era, from the earlier work whose ending is this world's beginning
 
 The full narrative record lives in [`../docs/master-archive.md`](../docs/master-archive.md). The folders here are working space for developing each piece; the archive is the consolidated authority.
 
@@ -27,7 +28,7 @@ The seal fails because the chimera governing Continent Four's evolution outgrew 
 
 1. **The player's relationship to the five protagonists.** Each continent has its own hero with a complete arc, while the player builds a character from a starting life. Are they one of the five, or someone else alive in the same era? Everything downstream depends on this.
 2. **Whether the rewrite is unwinding.** The partition *was* the wish. If the partition is broken, does the rest of the exchange still hold — or is the class system returning?
-3. **What assigned the classes**, and whether that mechanism still exists.
+3. **What determined which class options a person was offered**, and whether that mechanism still exists. What a class *was* is now settled — see [`prequel/`](prequel/).
 4. **The canon calendar** — per continent, and whether the five share a timeline before the break.
 5. **Continent macro-states** — what a continent *is* depends on when you arrive.
 6. Whether a continent's system travels with a visitor, and whether a native can learn another grammar.

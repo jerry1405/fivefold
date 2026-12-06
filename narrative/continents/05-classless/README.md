@@ -4,6 +4,8 @@
 
 This is the reformer's success case — the continent that drew the good outcome from the exchange, and never knew there was anything to compare itself to.
 
+**Clarification.** No continent has a class system; the word survives everywhere as a self-applied label and nothing more. What actually distinguishes Five is that it received **no organising power in exchange**. The other four were each handed a new force that reorganises life around itself — night and light, time, belief, evolution. Five was handed the removal and nothing else. It is the null replacement: the one place where all that happened is that an injustice stopped. (The folder name is therefore slightly misleading; `05-null` would be more accurate if it is ever worth renaming.)
+
 **Storylines:** *The Prideful Prince* and *The Battle Royale*. Both are, underneath, arguments about whether capability can be earned, measured or fairly constrained — which is exactly what a culture without assigned classes would spend itself arguing about.
 
 ---

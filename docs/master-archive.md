@@ -1,6 +1,6 @@
 # The World, the Game, and the Accountant
 
-**Master Archive — Version 1.0**
+**Master Archive — Version 1.1**
 
 *A consolidated record of the world, its cosmology, its five continents and their stories, the Contribution Index, the AI Accountant, and the Olam framework.*
 
@@ -140,13 +140,31 @@ This part is the foundation of the world's history and was established by the au
 
 **[CANON]** For the greater part of its history — the period before the partition, roughly ten thousand years before the present day — the world ran on a **class system**.
 
-Every person was *given* a class. A class was not a career chosen or a skill trained; it was assigned by the way the world itself worked, and it determined the ceiling of what that person could become. Classes were not equal. A swordsman's class conferred power that a cook's class did not.
+**[CANON]** Every person took a class at a **selection ceremony at the age of ten**. They chose — but only from the options they were offered, and *which options you were offered* is where the inequality lived. Most received the basic set (swordsman, archer, magician, assassin, cook, blacksmith, alchemist, tank, spear, claymore). Some were offered rarer options (saint, black mage, tamer, knight, paladin, strategist, bard, spirit summoner). A very few were offered rarer ones still (magic swordsman, the rarest of all; sage, mystic artist, berserker, sword saint, necromancer). And a handful were **born with** a class and given no choice at all.
 
-**[CANON]** The consequence was structural, not merely social: because the world distributed capability unequally and visibly, those with stronger classes preyed on those with weaker ones. Injustice was not a failure of law or culture that better institutions might correct. It was a property of the rules of reality.
+### 4.1 The gradient
+
+The mechanism is the important part, and it is subtler than a prohibition:
+
+> **Each class had its own method of earning experience.** A swordsman progressed by cutting things — a little for wood, more for a monster. Act outside your class and the system did not stop you. It simply paid you nothing.
+
+Nobody was forbidden anything. A swordsman could cast; he would just never get anywhere doing it. Within a generation the culture had converted that gradient into common sense — *it isn't worth it* — and people policed the boundary themselves. The cage had no bars. It had an incentive curve, which works better and costs nothing to enforce.
+
+Beyond progression, a class carried skills, perks, affinity with certain magic items, and a class-specific stat. Each let its holder manifest one weapon of its type at a time. And — the part with real menace — **a class influenced its holder's personality and behaviour, and their physique was subject to change because of it.** The class did not only constrain what was worth doing; it reshaped the person toward itself.
+
+**[CANON]** The consequence was structural, not merely social. Those with stronger classes preyed on those with weaker ones, and injustice was not a failure of law or culture that better institutions might correct. It was a property of the rules of reality.
 
 In this era the continents were freely traversable. There was one world, one system, and one hierarchy.
 
-**[OPEN]** What *assigned* the classes. The author's account is that people "were being given" classes by how the world works. Whether that implies an agent — a deity, a mechanism, a surviving intelligence — or an impersonal property of the world is undecided. The distinction matters: if something was doing the assigning, the Artifact overwrote its *output* and not necessarily the thing itself, and it may still exist.
+### 4.2 The god forsaken
+
+**[CANON]** One class was born with and never chosen. It manifested **a single rod that became any weapon** — shield, spear, bow, sword — which in practice was instant class-switching, with access to each imitated class's skills once acquired.
+
+Its price was total: no perks, and no benefit from the perks of any class it imitated; no class-specific stat; every imitated class starting from zero where a true practitioner would start well ahead; and **no known way to earn experience at all**. In a world where your class decided whether you lived, the best a god-forsaken could do was imitate. Hence the name.
+
+> **Editorial note.** The Class Era is the exact inverse of the Contribution Index. It was a world that priced **who you were** rather than **what you achieved** — the same act, the same result, a different reward, decided by an identity assigned in childhood. The AI Accountant exists to do precisely the opposite. The reformer was not only abolishing unfairness; he was trying to make a world that paid for what you actually did.
+
+**[OPEN]** What determined which options a person was offered, and whether the mechanism behind it still exists. If something was doing the assigning, the Artifact overwrote its *output* and not necessarily the thing itself. The prequel material establishes that a higher being authored at least some of the world's rules (see [`../narrative/prequel/`](../narrative/prequel/)), which sharpens the question rather than settling it.
 
 ## 5. The Artifact and the law of equivalent replacement
 
@@ -597,9 +615,13 @@ The gap between public recognition and actual contribution. The political conseq
 
 ## 16. Continent Five — the Classless World
 
-**[CANON]** Continent Five received the replacement the reformer actually wanted: **a generic magic system with no classes at all.** Anyone can wield magic. Anyone can wield martial arts. Capability is not assigned at birth.
+**[CANON]** Continent Five received the replacement the reformer actually wanted: **a generic magic system, with no classes at all.** Anyone can wield magic. Anyone can wield martial arts. Capability is not assigned at birth.
 
-> **Editorial note.** Continent Five is the reformer's success case and, structurally, the project's control group. Both of its storylines are about whether capability can be earned, measured or constrained fairly — which is exactly the question a continent without assigned classes would spend its culture arguing about. Two independent story concepts converging on that theme is strong evidence the placement is right.
+**A clarification, since §19.1 settles that no continent has a class system.** What distinguishes Continent Five is not that it lacks classes — nowhere has them any more. It is that Five received **no distinctive organising power in exchange**. The other four were each handed a new force that reorganises life around itself: night and light, time, belief, evolution. Five was handed the removal and nothing else. It is the null replacement, and the only continent where what happened is simply that an injustice stopped.
+
+> **Editorial note.** That makes Five the reformer's success case and the project's control group twice over. It is also why both of its storylines argue about whether capability can be earned, measured or fairly constrained: a culture that received no new system, and merely lost an old unfairness, is exactly the culture that would spend itself asking what anyone is actually worth. Two independently conceived stories converging on that question is strong evidence the placement is right.
+>
+> The folder name `05-classless` is now slightly misleading, since every continent is classless. `05-null` or `05-unchanged` would be more accurate if it is ever worth renaming.
 
 Two storylines are set here.
 
@@ -789,7 +811,27 @@ Recorded examples: a farmer, a chief's son, a merchant's son, a mercenary, a roy
 
 **[OPEN]** The complete list of supported starting identities, and exactly what changes mechanically between them.
 
-> **Editorial note — and a tension worth naming.** A starting life is, mechanically, a class: a world-assigned position that sets the ceiling on early capability. The cosmology holds that the class system was abolished ten thousand years ago. Either a starting life is explicitly *social position* rather than world-assigned capability — a meaningful and defensible distinction worth stating in the fiction — or the residue of the class system is the character-creation screen, in which case it is a plot point rather than a menu. The second reading is more interesting and considerably riskier. The decision interacts with the open question in §9 about whether the rewrite is unwinding.
+### 19.1 Class in the present day
+
+**[CANON]** There is no class system. There is only the word.
+
+The game presents its premise, its setting and its opening, and then asks *who do you want to be?* The player answers in their own words — *the son of a fisherman in a country whose economy is failing* — and is spawned into that life. **There is no class selection step.** Nothing is picked from a list.
+
+From there the player does whatever they want. Become a merchant. Become a cook. Become a fighter, and if a fighter, fight with a sword. Want to cast instead? Cast. Carry a sword, a staff and a shield at once and use all three. Open with the blade and finish with a spell.
+
+> **"Class" is a player-applied description, not a game-applied constraint.** Saying *I'm a mage* means precisely and only *I do magic*. It confers nothing, forbids nothing, and can be contradicted the moment it stops being true.
+
+No restriction, no gating, no penalty for switching, no progression lost by acting outside a label. The word survives because people still use it about themselves. The system behind it does not exist.
+
+**[CANON]** This settles the question of whether a starting life is a class. It is not. A starting life is **social position** — a family, a place, a set of circumstances, a set of people who already have opinions about you. It is where you begin, not what you are permitted to become. Capability is never assigned.
+
+> **Editorial note — why this is worth writing down.** The instinct is that a system which does nothing needs no documentation. The opposite is true here, for three reasons.
+>
+> **It is deliberate negative space, and this world contains a version that isn't.** The Class Era had classes that gated, taxed and reshaped the people who held them (§4), and that era is this world's history. Any reader arriving from it — or any contributor with ordinary RPG instincts — will assume class does *something*, and will reach for the obvious additions: a bonus for acting in-class, a penalty for switching, an archetype multiplier. Stating the absence is what prevents the system being quietly rebuilt by accident.
+>
+> **The absence is the worldbuilding.** The reformer abolished a world that priced who you were. Ten thousand years later, "class" is a word people use about themselves and nothing more. That is the evidence the reform worked, and it is told by a mechanic that isn't there rather than by exposition. It also reads as the god-forsaken condition made universal — imitate anything, switch instantly — with the curse that made it a curse removed.
+>
+> **It is a hard constraint on the Accountant.** If class confers nothing, then **nothing about a player's identity may modify their reward.** No class multiplier, no archetype bonus, no trade bonus for merchants. The Index prices the effect and only the effect. That forbids an entire family of future design decisions that would each look reasonable in isolation and would, together, reconstruct the thing the world was partitioned to destroy.
 
 ## 20. Canon events and routes
 
@@ -1210,7 +1252,7 @@ Consolidated. Resolved items from v0.1 are marked.
 
 1. ~~What is the world's history before the present day?~~ **Resolved** — Part Two.
 2. ~~Are the five storylines the same canon?~~ **Resolved** — they are five continents of one world.
-3. What assigned the classes, and does that mechanism still exist? (§4)
+3. ~~What *was* a class?~~ **Resolved** — §4, from the prequel material. Still open: what determined which options a person was offered, and whether that mechanism survives.
 4. If the partition was the wish and the partition is broken, is the rewrite unwinding? (§9)
 5. The final name of the world and the game, and whether Olam is the same project. (§43)
 6. The definitive timeline and canon event list, per continent — and whether the five run on a shared calendar. (§11, §20)
@@ -1219,9 +1261,9 @@ Consolidated. Resolved items from v0.1 are marked.
 
 ### The player
 
-9. **The player's relationship to the five protagonists.** (§24) — highest priority.
+9. **The player's relationship to the five protagonists.** (§24) — highest priority. The prequel supplies a strong candidate answer: its role system (main character / side character / mob) and its **anomaly** — one who occupies none of the three, and who either changes the world or vanishes trying. See [`../narrative/prequel/`](../narrative/prequel/).
 10. The complete list of starting identities and what changes mechanically between them. (§19)
-11. Whether a starting life is social position or a residue of the class system. (§19)
+11. ~~Whether a starting life is social position or a residue of the class system.~~ **Resolved** — §19.1. It is social position; there is no class system, only a word players apply to themselves.
 12. The full list of opening sequences and route-specific storylines.
 13. The intended endpoint, and the death/respawn model for the first release. (§26)
 14. Whether the opening arc is the continent's canon storyline or a parallel arc. (§21)
@@ -1288,6 +1330,8 @@ Where v0.1 was conservative because its sources were fragmentary, this version i
 ---
 
 # Appendix C — Changelog
+
+**v1.1** — Incorporated the prequel source material. Rewrote §4 (the Class Era) with the actual class mechanics: the selection ceremony at ten, tiered options, the per-class experience gradient, class influence over personality and physique, and the god-forsaken class. Added §19.1 establishing that the present day has no class system — only a player-applied word — which settles the open question about whether a starting life is a class. Clarified what distinguishes Continent Five now that no continent has classes. Added the prequel page under `narrative/prequel/` and the no-identity-modifier constraint to the economic layer.
 
 **v1.0** — Rewritten in full. Added Part Two (the cosmology: the Class Era, the Artifact and equivalent replacement, the partition and the Line, one energy with five grammars, the Chimera and the break). Restructured the five story concepts into Part Three as the five continents, with system assignments. Added the convergence and second-playthrough design to Part Four, and the question of the player's relationship to the five protagonists. Added Part Nine on the implementation state, read from the repository. Added the dialogue-tier analysis. Consolidated and re-sorted all open questions, marking two as resolved. Retained every substantive claim from v0.1.
 

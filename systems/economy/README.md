@@ -10,6 +10,18 @@
 
 Nothing here should be monetised until the accounting layer has been shown to price honestly under adversarial pressure.
 
+## The identity constraint
+
+**Nothing about who a player is may modify what they are paid.**
+
+No class multiplier. No archetype bonus. No trade bonus for calling yourself a merchant, no combat bonus for calling yourself a swordsman. The Index prices the effect, and only the effect.
+
+This is not a style preference — it is the reason the world exists. The Class Era priced the *producer* instead of the *outcome*: the same act, the same result, a different reward, decided by an identity assigned in childhood. That is what the reformer spent the world to destroy. A reward rule keyed to identity rebuilds it.
+
+The risk is that each such rule looks reasonable on its own. A merchant bonus is an obvious piece of RPG design. Several of them together are the class system, restored by increments, inside the one system built to refute it. Treat any proposal that keys reward to identity rather than to realised effect as a defect.
+
+See the archive §19.1 and [`../../narrative/prequel/`](../../narrative/prequel/).
+
 ## Contribution categories
 
 Recorded design categories, not a finalised scoring formula:
